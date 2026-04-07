@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>The world of books</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome 6 (الإصدار المستقر) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header id="header">
+        <div class="navbar">
+            <img src="./img/logo.png" class="logo" alt="Logo">
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </nav>
+            <!-- زر القائمة للجوال -->
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="content">
+                <h1>Open a Book, Open Your Mind !</h1>
+                <p>Welcome to our library ,a place where stories inspire and knowledge grows.
+                Explore our collection and find the perfect book for your journey.</p>
+                <a href="#categories" class="btn-primary">Browse Books</a>
+            </div>
+            <img src="./img/br5.png" class="img" alt="Books">
+        </section>
+
+        <section id="categories">
+            <div class="container2">
+                <h2>
+                    <i class="fa-solid fa-book"></i> Explore Our Categories
+                </h2>
+                <div class="content-about">
+                    <div class="row">
+                        <div class="item1">
+                            <a href="novels.html">
+                                <h3>Novels</h3>
+                                <img src="./img/no1.jfif" alt="Novels">
+                                <p>Fictional works that explore characters,emotions and human lives_from classic masterpieces to contempoary stories.</p>
+                            </a>
+                        </div>
+                        <div class="item1">
+                            <a href="self-development.html">
+                                <h3>Self-Development</h3>
+                                <img src="./img/se1.jfif" alt="Self Development">
+                                <p>Practical books that teach habits , productivity and personal growth strategis for everyday life.</p>
+                            </a>
+                        </div>
+                        <div class="item1">
+                            <a href="science.html">
+                                <h3>Science</h3>
+                                <img src="./img/science.jfif" alt="Science">
+                                <p>Accessible books that explain big scientific ideas_evolution , the universe , biology and modern discoveries.</p>
+                            </a>
+                        </div>
+                        <div class="item1">
+                            <a href="technology.html">
+                                <h3>Technology</h3>
+                                <img src="./img/te1.png" alt="Technology">
+                                <p>Guides and thought-pieces on programming , digital tools , AI and how technology shapes the future.</p>
+                            </a>
+                        </div>
+                        <div class="item1">
+                            <a href="history.html">
+                                <h3>History</h3>
+                                <img src="./img/tar1.jfif" alt="History">
+                                <p>Narratives and analyses about past events , civiliations and the forces that shaped societies.</p>
+                            </a>
+                        </div>
+                        <div class="item1">
+                            <a href="childrens-books.html">
+                                <h3>Children's Books</h3>
+                                <img src="./img/ch1jfif.jfif" alt="Children Books">
+                                <p>Picture books and short stories that spark imagination , moral lessons and early reading skills.</p>
+                            </a>
+                        </div>
+                        <div class="item1">
+                            <a href="poetry-philosophy.html">
+                                <h3>Poetry & Philosophy</h3>
+                                <img src="./img/ps1.jfif" alt="Poetry">
+                                <p>Lyric poems and reflective essays that probe meaning , love , existence and the human condition.</p>
+                            </a>
+                        </div>
+                        <div class="item1">
+                            <a href="business-leadership.html">
+                                <h3>Business & Leadership</h3>
+                                <img src="./img/tar2.jfif" alt="Business">
+                                <p>Books on management , startups , strategy and leadership lessons drawn from real companies.</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="Contact">
+            <div class="contact-us1">
+                <div class="content">
+                    <h2>Contact Us</h2>
+                    <p>We'd love to hear from you. Share your feedback , questions , or ideas with us anytime.</p>
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" id="Message" rows="6"></textarea>
+                        <button class="button" type="submit">Send Message</button>
+                    </form>
+                    <div class="sos">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-google"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="map">
+                    <!-- خريطة سوريا - دمشق -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d425684.25926586846!2d36.07448665265522!3d33.5102222084589!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1518e6d4133a7611%3A0x6b8f7b9b9e5e8e3!2sDamascus%2C%20Syria!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2025 | All rights reserved</p>
+    </footer>
+
+    <!-- ملف الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
